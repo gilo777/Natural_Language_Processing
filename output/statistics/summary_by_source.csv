@@ -1,0 +1,9 @@
+source,length_mean,length_sum,length_count,tree_depth_mean,count_gerunds_sum,count_infinitives_sum,count_subordinators_sum,noun_count_sum,verb_count_sum,adj_count_sum
+bible,17.08,34170,2000,4.77,5,339,1054,12481,5399,694
+mishna,65.99,133492,2023,6.24,14,1160,724,40724,23024,6398
+modern,11.04,33769,3059,3.78,14,640,160,9300,4777,2152
+modern_blogs,9.88,11855,1200,3.27,10,261,49,2378,1587,526
+modern_forums,16.17,9704,600,4.39,2,225,79,2731,976,515
+modern_literature,19.45,11670,600,5.25,1,177,43,4445,1247,883
+modern_medical,18.97,22766,1200,5.7,3,523,167,9445,2578,2153
+modern_news,21.68,26016,1200,5.7,6,428,203,10092,2876,1794

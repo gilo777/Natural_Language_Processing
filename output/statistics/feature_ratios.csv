@@ -1,0 +1,9 @@
+source,sentences,avg_length,avg_tree_depth,gerund_infinitive_ratio,verb_noun_ratio,subordinator_rate,v1_percentage,v2_percentage
+modern,3059,11.039,3.779,0.022,0.514,0.052,7.813,27.035
+mishna,2023,65.987,6.236,0.012,0.565,0.358,15.67,31.735
+bible,2000,17.085,4.772,0.015,0.433,0.527,34.8,10.25
+modern_news,1200,21.68,5.698,0.014,0.285,0.169,19.167,41.75
+modern_medical,1200,18.972,5.703,0.006,0.273,0.139,9.0,37.5
+modern_blogs,1200,9.879,3.273,0.038,0.667,0.041,4.417,17.25
+modern_literature,600,19.45,5.25,0.006,0.281,0.072,16.167,34.5
+modern_forums,600,16.173,4.395,0.009,0.357,0.132,3.833,18.0

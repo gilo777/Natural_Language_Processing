@@ -1,0 +1,6 @@
+Genre,Euclidean_Distance_to_Bible,Euclidean_Distance_to_Mishna,Cosine_Distance_to_Bible,Cosine_Distance_to_Mishna,Closer_To_Euclidean,Closer_To_Cosine
+blogs,1.2835,3.8245,0.6567,1.8344,Biblical,Biblical
+forums,1.8462,3.6626,1.209,1.5345,Biblical,Biblical
+literature,2.5884,3.7456,1.5262,1.2617,Biblical,Mishnaic
+medical,1.7636,3.0893,1.493,1.1616,Biblical,Mishnaic
+news,1.9209,3.1613,1.5163,1.152,Biblical,Mishnaic
